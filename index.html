@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+  <title>TenAI – Entrenamiento inteligente para tenis</title>
+  <meta name="description" content="TenAI aplica inteligencia artificial para analizar el gesto técnico del tenis. Instalación plug & play, app con métricas y módulos para entrenadores y jugadores.">
+  <style>
+    :root { --primary: #142A44; --accent: #84B754; --bg: #FFFFFF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--primary); background: var(--bg); }
+    a { color: var(--accent); text-decoration: none; }
+    img { max-width: 100%; display:block; }
+    .btn { display:inline-block; padding: .9rem 1.2rem; border-radius: 10px; font-weight: 700; letter-spacing:.2px; }
+    .btn-primary { background: var(--accent); color: #0b1c2e; box-shadow: 0 8px 24px rgba(132,183,84,.35); }
+    .btn-outline { border: 2px solid var(--accent); color: var(--accent); }
+
+    .nav { position: sticky; top:0; backdrop-filter: blur(8px); background: rgba(255,255,255,.9); border-bottom:1px solid #e4ebf5; z-index:999; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+    .nav .wrap { display:flex; align-items:center; gap:1rem; }
+    .nav ul { list-style:none; display:flex; gap:1rem; margin:0; padding:0; }
+    .nav li a { padding:.6rem .8rem; border-radius:8px; }
+    .nav li a:hover { background:#f4f7fb; }
+
+    header { background:#0f2238; color:#fff; }
+    .hero { display:grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; align-items:center; padding: 3rem 0; }
+    .hero-left { display:flex; flex-direction:column; gap:1rem; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 .5rem; }
+    .subtitle { font-size: 1.1rem; opacity: .95; margin-bottom: 1.2rem; color:#cfe4ff; }
+
+    .section { padding: 3.5rem 0; }
+    .section h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 1rem; color: var(--primary); }
+    .grid-3 { display:grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+    .grid-4 { display:grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+    .card { background:#fff; border:1px solid #e4ebf5; padding: 1.2rem; border-radius: 14px; box-shadow:0 6px 20px rgba(20,42,68,.06); }
+    .card h3 { margin:0 0 .6rem; font-size: 1.2rem; color: var(--primary); }
+    .card p { margin:.2rem 0; color: #22364f; }
+
+    .pricing { background: #f8fbff; }
+    .price-card { background:#fff; border:1px solid #dfe7f1; padding: 1.2rem; border-radius: 14px; box-shadow:0 6px 20px rgba(20,42,68,.05); }
+    .price { font-weight:800; font-size:1.8rem; color: var(--primary); }
+
+    .summary { background:#fbfffa; border-top: 4px solid var(--accent); }
+    .summary p { font-size:1.05rem; color:#22364f; }
+
+    .footer { background:#0f2238; color:#cfe4ff; padding: 2rem 0; }
+    .legal { font-size:.9rem; opacity:.85; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .hero-right { order:-1; } .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class='nav'>
+    <div class='wrap'>
+      <!-- Logo subido por el usuario (reemplaza el archivo en assets/img/logo_tenai_uploaded.png) -->
+      <img src='assets/img/logo_tenai_uploaded.png' alt='TenAI logo' style='width:160px;height:auto;'>
+      <ul>
+        <li><a href='#inicio'>Inicio</a></li>
+        <li><a href='#solucion'>Solución</a></li>
+        <li><a href='#como-funciona'>Cómo funciona</a></li>
+        <li><a href='#modulos'>Módulos</a></li>
+        <li><a href='#planes'>Precios</a></li>
+        <li><a href='#demo'>Demo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id='inicio'>
+    <div class='wrap hero'>
+      <div class='hero-left'>
+        <h1>Entrenamiento inteligente para tenis</h1>
+        <p class='subtitle'>Aplicamos IA para analizar el gesto técnico: ángulos, impacto, rotación y trayectoria, ofreciendo <strong>feedback objetivo</strong> y mejoras visibles desde el primer día.</p>
+        <div class='cta'>
+          <a class='btn btn-primary' href='#demo'>Solicitar demo</a>
+          <a class='btn btn-outline' href='#solucion'>Conocer la solución</a>
+        </div>
+      </div>
+      <div class='hero-right'>
+        <!-- Foto generada -->
+        <img src='assets/img/hero_photo.png' alt='TenAI – entrenamiento inteligente'>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class='section summary' id='solucion'>
+      <div class='wrap'>
+        <h2>TenAI en 30 segundos</h2>
+        <p><strong>TenAI</strong> convierte cualquier pista en un entorno de alto rendimiento sin obras: instalamos un sistema de cámaras que capta cada golpe desde varios ángulos y nuestra <strong>IA</strong> analiza el gesto técnico en tiempo real. Entrenadores y jugadores reciben un <strong>feedback claro</strong> en la app: comparativas, slow motion y métricas objetivas. La propuesta es <em>plug & play</em>, escalable y con módulos para distintos perfiles (Coach, Player, Rehab y Junior).</p>
+      </div>
+    </section>
+
+    <section class='section' id='como-funciona'>
+      <div class='wrap'>
+        <h2>Cómo funciona</h2>
+        <div class='grid-3'>
+          <div class='card'><h3>Captura</h3><p>Cámaras 120–240 fps, FHD 1080p desde múltiples ángulos.</p></div>
+          <div class='card'><h3>Procesamiento IA</h3><p>Modelos entrenados para reconocer patrones técnicos del tenis y detectar errores imperceptibles.</p></div>
+          <div class='card'><h3>Feedback y datos</h3><p>Visualización 3D, métricas clave y comparativas en app y plataforma web.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class='section' id='modulos'>
+      <div class='wrap'>
+        <h2>Módulos</h2>
+        <div class='grid-4'>
+          <div class='card'><h3>Coach</h3><p>Plantillas de corrección, informes PDF y chat técnico.</p></div>
+          <div class='card'><h3>Player</h3><p>Retos semanales, gamificación y métricas personales.</p></div>
+          <div class='card'><h3>Rehab</h3><p>Protocolos 12 semanas, alertas de sobrecarga y seguimiento.</p></div>
+          <div class='card'><h3>Junior</h3><p>Interfaz simplificada, voz asistida y análisis a 3 parámetros.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class='section pricing' id='planes'>
+      <div class='wrap'>
+        <h2>Planes y precios</h2>
+        <div class='grid-3'>
+          <div class='price-card'>
+            <h3>Club</h3>
+            <p class='price'>1.200 € / mes · por pista</p>
+            <ul>
+              <li>Hasta 4 dispositivos enlazados</li>
+              <li>Incluye Rehab y Junior</li>
+              <li>–20% si &gt; 4 pistas</li>
+            </ul>
+          </div>
+          <div class='price-card'>
+            <h3>Academia</h3>
+            <p class='price'>1.500 € / mes · por pista</p>
+            <ul>
+              <li>Hasta 8 dispositivos enlazados</li>
+              <li>Incluye Rehab, Junior y Coach</li>
+            </ul>
+          </div>
+          <div class='price-card'>
+            <h3>Particular</h3>
+            <p class='price'>700 € / mes · por pista</p>
+            <ul>
+              <li>1 dispositivo enlazado</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class='section' id='demo'>
+      <div class='wrap'>
+        <h2>Solicitar demo</h2>
+        <p>Cuéntanos tu club o academia y te contactamos para montar una prueba en pista.</p>
+        <form action='#' method='post' class='card'>
+          <label>Nombre</label><br>
+          <input type='text' name='nombre' placeholder='Tu nombre' style='width:100%; padding:.7rem; border:1px solid #ccd7e6; border-radius:8px;'><br><br>
+          <label>Email</label><br>
+          <input type='email' name='email' placeholder='tu@email.com' style='width:100%; padding:.7rem; border:1px solid #ccd7e6; border-radius:8px;'><br><br>
+          <label>Mensaje</label><br>
+          <textarea name='mensaje' rows='4' placeholder='Cuéntanos brevemente tus necesidades' style='width:100%; padding:.7rem; border:1px solid #ccd7e6; border-radius:8px;'></textarea><br><br>
+          <button class='btn btn-primary' type='submit'>Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class='footer'>
+    <div class='wrap'>
+      <p><img src='assets/img/logo_tenai_uploaded.png' alt='TenAI' style='width:140px;height:auto;'></p>
+      <p class='legal'>TenAI no sustituye al entrenador; proporciona análisis técnico objetivo para apoyar la decisión profesional. Uso responsable de imágenes y datos conforme a RGPD y LOPDGDD.</p>
+      <p class='legal'>© 2025 TenAI. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
